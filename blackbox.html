@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<!--
+    Anything you put in between the double-dash arrow symbols shown around
+    this block of text is designated a 'comment' intended for human coders
+    and ignored by the computer. The top "<!DOCTYPE html>" line of code 
+    declares that this text file is to be interpreted as HTML code.
+-->
+
+<html lang=en>
+<!--
+    This opening tag marks the start of the html code.  Everything below
+    until the </html> closing tag is part of this element. "lang" is an
+    attribute defining the language of the website. The value "en" 
+    indicates this site is written in English. We indent the content
+    inside an element to make it easier for people to read and understand.
+-->
+
+    <head>
+    <!--Code *about* the website, NOT displayed in the browser window.-->
+
+        <meta charset="UTF-8"> <!--Sets site to use standard characters.-->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Sizes your site to the visitor's screen size -->
+
+        <meta name="author" content="Kavin Manimaran">
+        <!--
+            Some tags like "meta" are self-closing. They have "attributes" 
+            but no inner content and they don't need or use a closing tag.
+        -->
+
+        <title>Kavin's Black Box Model</title>
+        <!--The 'title' is what's displayed in the browser tab.-->
+
+        <link rel="stylesheet" href="style.css">
+        <!--
+            HTML (HyperText Markup Language) code is for the website 
+            content. CSS (Cascading Style Sheets) code is for the website 
+            style. The line above tells the browser the file location and 
+            file name to find this code that you'll write/edit there.
+        -->
+
+        <link rel="icon" type="image/png" href="favicon.png">
+        <!--
+            When you make a favicon, export/name it exactly favicon.png
+            and upload to the top level of your repo, then this line of
+            code will use it as your site icon in the browser tab.
+        -->
+
+
+    </head>
+
+    <body> 
+
+
+<!--Everything to be displayed in the browser window.-->
+<h1>What's in the Mystery Black box?</h1>
+<h3> What is the mystery black box?</h3>
+<p> The mystery black box is a box. We don't know what is happening inside of it. Our goal for this project is to create a cardboard model of what we think is happening inside. We are doing this is New Media and Tech for a Social Change at ESUMS.</p>
+
+<img class="side-by-side" src="media/CU_EST_POV_ByMe.JPG" Width="400" alt="a photo of our whole box once it finished">
+<!-- A QR code of this page: a phone that scans it opens your page -->
+<div class="side-by-side qr-box">
+    <div id="qr"></div>
+    <p>Scan this to see my sense in AR.</p>
+</div>
+
+<!-- NEW: a JavaScript library that draws QR codes, then the code that uses it -->
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@2.0.4/dist/qrcode.js"></script>
+<script>
+    // location.href is this page's address
+    const qr = qrcode(0, "M");
+    qr.addData(location.href);
+    qr.make();
+    document.getElementById("qr").innerHTML = qr.createSvgTag(4, 8);
+</script>
+<h2>CLAIM</h2>
+
+<p>I think the mystery black box contains one big tipping bucket that will spill all of the water once it gets filled up
+<h2>EVIDENCE</h2>
+
+<h4>What was your approach to figuring out how the Mystery Black Box works?</h4>
+<p>When we first started we tested Mr. Sinuses Black box. We poured water in measurements of 1000 ml each time. We also measured how much water came out each time. After that we sketched our idea of what we thought was in the Mystery Black Box. </p>
+<h4>What did you do and see in our initial tests or observations of the box?</h4>
+
+  <p class="side-by-side">In our initial observations we saw that when we poured the water, sometimes no water came out, sometimes a little bit came out, and sometimes a lot came out.
+The water also comes out at different speeds.When there is a patch of trials when there is little to no water, the next one usually has a lot of water</p>
+  <img class="side-by-side" src="media/IMG_0529.JPG" Width="700" alt="Photo of us building our box">
+ 
+</div>
+
+<h3>Mr. Sinusas’s Black Box Quantitative Data</h3>
+
+<table>
+
+  <tr>
+    <th>Trial</th>
+    <th>Volume of Water INPUT (ml)</th>
+    <th>Volume of Water OUTPUT (ml)</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>1000ml</td>
+    <td>0ml</td>
+  </tr>
+ <tr>
+    <td>2</td>
+    <td>1000ml</td>
+    <td>790</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>1000ml</td>
+    <td>840ml</td>  <tr>
+    <td>4</td>
+    <td>1000ml</td>
+    <td>910ml</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>1000ml</td>
+    <td>1540ml</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>1000ml</td>
+    <td>1730ml</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>1000ml</td>
+    <td>660ml</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>1000ml</td>
+    <td>840ml</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>1000ml</td>
+    <td>1750ml</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>1000ml</td>
+    <td>600ml</td>
+  </tr>
+</table>
+
+<h3>Mr. Sinusas’s Black Box Qualitative Data</h3>
+<ul>
+	<li>When we pour the water, sometimes no water comes out</li>
+	<li>Sometimes a little water comes out</li>
+	<li>And sometimes a lot of water comes out</li>
+	<li>Water also comes at different speeds</li>
+</ul>
+
+
+<h3>What were the materials in your black box models?</h3>
+<ul class="side-by-side">
+	<li>Cardboard</li>
+	<li>Bucket</li>
+	<li> Clear Acrylic tubes</li>
+	<li>Graduated Cylinder</li>
+	<li>Funnel</li>
+	<li>Tape</li>
+	<li>Scissors</li>
+	<li>3 Wood Dowels</li>
+	<li>String</li>
+</ul>
+
+<img class="side-by-side" src="media/IMG_0191.JPG" width="800" alt="Our materials">
+
+<h3>What methods did you use to build and test your model?</h3>
+<ol class="side-by-side">
+	<li>Make a box out of cardboard</li>
+	<li>Make a hole at the top of the box and place a funnel into it</li>
+	<li>Build pipes attached to the inside of the box leading to a big bucket</li>
+	<li>Build the bucket at  slight inclined angle</li>
+	<li>Make more pipes underneath the bucket so the water from the bucket will fall into those pipes</li>
+	<li>Make sure all pipes and buckets are connected</li>
+	<li>Use a graduated cylinder to measure 1000 ml of water</li>
+	<li>Pour the 1000 ml into the the funnel and measure how much water comes out</li>
+	<li>Write down the data you got and repeat steps 8 & 9, 5 more times</li>
+</ol>
+<img class="side-by-side" src="media/IMG_0526.JPG" width="500" alt="us testing">
+
+
+
+
+<h3>Green teams Black Box Model Quantitative Data</h3>
+<table>
+  <tr>
+    <th>Trial</th>
+    <th>Volume of Water INPUT (ml)</th>
+    <th>Volume of Water OUTPUT (ml)</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>100ml</td>
+    <td>0ml</td>
+  </tr>
+ <tr>
+    <td>2</td>
+    <td>100ml</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>100ml</td>
+    <td>0ml</td>  <tr>
+    <td>4</td>
+    <td>100ml</td>
+    <td>150ml</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>100ml</td>
+    <td>75ml</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>100ml</td>
+    <td>0ml</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>100ml</td>
+    <td>50ml</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>100ml</td>
+    <td>250ml</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>100ml</td>
+    <td>0ml</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>100ml</td>
+    <td>0ml</td>
+  </tr>
+</table>
+
+<h3>Green Teams Black Box Model Qualitative Data</h3>
+<ul>
+	<li>The water came out at all speeds</li>
+	<li>The amount of water coming out varies</li>
+	<li>If a little water came out, it came out and slow speeds</li>
+	<li>If a lot of water came out it was faster</li>
+	<li>The water was loud</li>
+</ul>
+
+<h2>Reasoning</h2>
+<h3>Reasoning Part 1</h3>
+<h4>What are models and how are they useful?</h4>
+<p>Models are simplified versions of a more complex or unknown object. In our case the unknown object is Mr. Sinusas’s Black Box, and our cardboard box is the model. Models are useful in lots of ways but one of them is helping us get a better understanding of the unknown. They can also help communicate your ideas to other people.</p>
+<h4>What are the general strengths and limitations of a model?</h4>
+<p>The strengths of a model are the fact that it is simple to make, can communicate ideas more easily, and is often cheaper than making the real thing. Some limitations could be, simplifying things too much, making ideas harder to understand if not built right, and distorting the complexity of your idea.</p>
+<h3>Reasoning Part 2</h3>
+<h4>Why you should believe me</h4>
+<p>I believe that my claim is right because when we look at the data we can see that in Mr. Sinusas’s Box the water came out at different speeds and the amount varied. This is also seen in our model which shows that our claim is right. Another example is if we look at the data we can see how in trials 6 and 9, Mr Sinusas’s black box outputted almost twice the amount of water that went in. This was seen in our model during trials 8 and 4. This is more evidence to show why our claim about there being a tipping bucket inside of the Mystery Black Box is right.<p>
+
+<h3>Reasoning Part 3</h3>
+<h4>Why the counter claim is incorrect</h4>
+<p>Another example of a potential claim would be instead of having 1 big tipping cup, there might be lots of little cups with holes. If this were true, in the data we would see that the amount of water coming out would be the same. The speed of water would also stay the same because every time we pour water, the water has to take the same path. There are no different paths for the water to take, making the amount and speed of water the same every time.</p>
+
+<h2>DIGITAL PHOTOGRAPHY, DESIGN, AND ANIMATION WORK</h2>
+<h3>Photography with Professional dSLR Cameras</h3>
+<p>In this project we took lots of photos of the process. We used skills such as the rule of thirds to make our photos interesting and appealing. We took photos of us building our box, testing our box, and even designing our box. We used a mixture of different angles and framing types to take our photos. We used angles such as the dutch angle, the high angle, and the low angle. </p>
+<img ______  >
+<img ______  >
+<img ______  >
+
+<h3>2D Design & Animation in Adobe Photoshop</h3>
+<p>During this project, we did a lot of 2d work on PhotoShop. When we started designing our project, we drew up multiple ideas using the drawing tablets. Once we decided our idea we used animation tools to create an animation of our black box model. We used 2 different types of animation, key frame and frame by frame animation. Using both of these helped us make our animation of our black box model the best it could be.</p>
+<img _____  >
+<h3>3D Design & Animation in Autodesk Maya</h3>
+<p>Once we did all of the steps above we got into the 3d part of this project. We used the software Maya to create a 3d animation of our black box model. We built of black box model inside of Maya using tools such as, extrude, bevel, multicut, and many more. After that it was time for the animation part. We created a camera to change the camera angle of our animation,  moved the pieces to show how our model would work, and we used rigging to create a hand that moved like a normal hand would.</p>
+
+
+<video controls autoplay muted loop playsinline>
+    <source src="media/animation.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<h2>PORTRAIT OF A GRADUATE REFLECTION</h2>
+<p>My group demonstrated many qualities of the Portrait of a Graduate, especially being a resilient learner. We showed this quality when we were building our mystery black box and designing how the cup inside would work. We had to try many different approaches before we finally found one that succeeded. This experience shows how our group acted as resilient learners. . </p>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model(1).glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
+
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
