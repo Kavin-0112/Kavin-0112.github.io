@@ -59,24 +59,21 @@
 <p> The mystery black box is a box. We don't know what is happening inside of it. Our goal for this project is to create a cardboard model of what we think is happening inside. We are doing this is New Media and Tech for a Social Change at ESUMS.</p>
 
 <img class="side-by-side" src="media/CU_EST_POV_ByMe.JPG" Width="400" alt="a photo of our whole box once it finished">
-<!-- A QR code of this page: a phone that scans it opens your page -->
-<div class="side-by-side qr-box">
-    <div id="qr"></div>
-    <p>Scan this to see my sense in AR.</p>
-</div>
-
-<!-- NEW: a JavaScript library that draws QR codes, then the code that uses it -->
-<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@2.0.4/dist/qrcode.js"></script>
-<script>
-    // location.href is this page's address
-    const qr = qrcode(0, "M");
-    qr.addData(location.href);
-    qr.make();
-    document.getElementById("qr").innerHTML = qr.createSvgTag(4, 8);
-</script>
+<img class="side-by-side" src="media/ar-qr.png" alt="QR code: scan it to see my 3D scene in Augmented Reality" width="160">
 <h2>CLAIM</h2>
 
 <p>I think the mystery black box contains one big tipping bucket that will spill all of the water once it gets filled up
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model (1).glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
+
 <h2>EVIDENCE</h2>
 
 <h4>What was your approach to figuring out how the Mystery Black Box works?</h4>
@@ -272,13 +269,13 @@ The water also comes out at different speeds.When there is a patch of trials whe
 <h2>DIGITAL PHOTOGRAPHY, DESIGN, AND ANIMATION WORK</h2>
 <h3>Photography with Professional dSLR Cameras</h3>
 <p>In this project we took lots of photos of the process. We used skills such as the rule of thirds to make our photos interesting and appealing. We took photos of us building our box, testing our box, and even designing our box. We used a mixture of different angles and framing types to take our photos. We used angles such as the dutch angle, the high angle, and the low angle. </p>
-<img ______  >
-<img ______  >
-<img ______  >
+<img src="media/Copy of IMG_0543.JPG" width="250">
+<img src="media/IMG_0539.JPG" width="250">
+<img src="media/IMG_0508.JPG" width ="250">
 
 <h3>2D Design & Animation in Adobe Photoshop</h3>
-<p>During this project, we did a lot of 2d work on PhotoShop. When we started designing our project, we drew up multiple ideas using the drawing tablets. Once we decided our idea we used animation tools to create an animation of our black box model. We used 2 different types of animation, key frame and frame by frame animation. Using both of these helped us make our animation of our black box model the best it could be.</p>
-<img _____  >
+<p class="side-by-side">During this project, we did a lot of 2d work on PhotoShop. When we started designing our project, we drew up multiple ideas using the drawing tablets. Once we decided our idea we used animation tools to create an animation of our black box model. We used 2 different types of animation, key frame and frame by frame animation. Using both of these helped us make our animation of our black box model the best it could be.</p>
+<img class="side-by-side" src="media/KavinBlackBox.gif" width="500">
 <h3>3D Design & Animation in Autodesk Maya</h3>
 <p>Once we did all of the steps above we got into the 3d part of this project. We used the software Maya to create a 3d animation of our black box model. We built of black box model inside of Maya using tools such as, extrude, bevel, multicut, and many more. After that it was time for the animation part. We created a camera to change the camera angle of our animation,  moved the pieces to show how our model would work, and we used rigging to create a hand that moved like a normal hand would.</p>
 
@@ -291,18 +288,8 @@ The water also comes out at different speeds.When there is a patch of trials whe
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 
 <h2>PORTRAIT OF A GRADUATE REFLECTION</h2>
-<p>My group demonstrated many qualities of the Portrait of a Graduate, especially being a resilient learner. We showed this quality when we were building our mystery black box and designing how the cup inside would work. We had to try many different approaches before we finally found one that succeeded. This experience shows how our group acted as resilient learners. . </p>
+<p>My group demonstrated many qualities of the Portrait of a Graduate, especially being a resilient learner. We showed this quality when we were building our mystery black box and designing how the cup inside would work. We had to try many different approaches before we finally found one that succeeded. This experience shows how our group acted as resilient learners.</p>
 
-<!-- Your scene: drag to spin, scroll to zoom -->
-<model-viewer id="scene" src="media/model (1).glb"
-    alt="My 3D scene of the black box"
-    camera-controls autoplay shadow-intensity="0.6">
-</model-viewer>
-
-<!-- Pauses the animation, or plays it again -->
-<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
-    Play / Pause
-</button>
 
     </body>
 </html>
